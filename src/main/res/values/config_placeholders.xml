@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="maya_api_endpoint_placeholder">https://example.invalid/maya</string>
-    <string name="maya_default_locale">hi-IN</string>
-</resources>
