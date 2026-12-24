@@ -5,19 +5,24 @@ plugins {
 }
 
 android {
-    namespace = "com.chulbuli.companion"
+    namespace = "com.maya.companion"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.chulbuli.companion"
+        applicationId = "com.maya.companion"
         minSdk = 24
         targetSdk = 35
         versionCode = 1
         versionName = "0.1.0"
     }
 
-    buildFeatures {
-        compose = true
+    buildTypes {
+        debug {
+            isMinifyEnabled = false
+        }
+        release {
+            isMinifyEnabled = false
+        }
     }
 
     compileOptions {
@@ -27,6 +32,10 @@ android {
 
     kotlinOptions {
         jvmTarget = "17"
+    }
+
+    buildFeatures {
+        compose = true
     }
 }
 
